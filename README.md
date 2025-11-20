@@ -1,16 +1,28 @@
-# teachercourse
+This repository contains the frontend part of a Learning Management System (LMS) built using Flutter as a university team project.
 
-A new Flutter project.
+Features I developed:
 
-## Getting Started
+UI implementation for multiple screens
+Course list page
+App layout & basic navigation
+General structure of the Flutter project
 
-This project is a starting point for a Flutter application.
+About the project
 
-A few resources to get you started if this is your first Flutter project:
+This Flutter app was part of a larger LMS built by a team.
+This repository contains only the part I personally developed (Frontend).
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+The app aims to provide a simple educational platform where teachers can upload classes and students can access them.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Tech Stack:
+Flutter
+Dart
+Material Design
+Responsive UI
+MV structure (basic architecture)
+
+Author
+
+Saad Mouty
+Flutter Developer
+GitHub: https://github.com/SaadMouty
